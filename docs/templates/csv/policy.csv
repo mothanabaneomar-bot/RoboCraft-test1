@@ -1,0 +1,2 @@
+policy_id,currency,as_of,horizon_end,basis,opening_cash,reserve_cash,budget_remaining,priority_1,priority_2,priority_3,inventory_complete,inbound_complete,obligations_complete,source_ref,effective_at,known_at,tenant_id
+POL-DEMO,JOD,2026-11-29T08:00:00Z,2026-11-30,SCENARIO,10.000,0.000,10.000,PROFIT,AVAILABILITY,SAFETY,true,true,true,SYNTHETIC-policy-1,2026-11-29T08:00:00Z,2026-11-29T08:00:00Z,demo

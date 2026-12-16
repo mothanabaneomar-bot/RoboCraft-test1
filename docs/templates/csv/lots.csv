@@ -1,0 +1,2 @@
+lot_id,sku_id,available_from,last_usable_date,on_hand,reserved,quarantined,damaged,unit_book_cost,currency,source_ref,effective_at,known_at,tenant_id,cleared_before,clearance_ref
+LOT-OPEN,SKU-DEMO,2026-11-29T08:00:00Z,2027-02-01,0,0,0,0,0.000,JOD,SYNTHETIC-lots-1,2026-11-29T08:00:00Z,2026-11-29T08:00:00Z,demo,,

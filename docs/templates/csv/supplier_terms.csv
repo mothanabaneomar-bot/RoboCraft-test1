@@ -1,0 +1,4 @@
+terms_id,supplier_id,currency,min_goods,min_basis,final_order_fee,price_scale,rounding_quantum,rounding_mode,rounding_stage,min_remaining_days,reference_invoice,source_ref,effective_at,known_at,tenant_id
+TERM-A,A,JOD,0.000,MERCHANDISE_NET,0.000,3,0.001,HALF_UP,LINE,1,SYNTHETIC-TERMS-A,SYNTHETIC-supplier_terms-1,2026-11-29T08:00:00Z,2026-11-29T08:00:00Z,demo
+TERM-B,B,JOD,0.000,MERCHANDISE_NET,0.000,3,0.001,HALF_UP,LINE,1,SYNTHETIC-TERMS-B,SYNTHETIC-supplier_terms-2,2026-11-29T08:00:00Z,2026-11-29T08:00:00Z,demo
+TERM-C,C,JOD,0.000,MERCHANDISE_NET,0.000,3,0.001,HALF_UP,LINE,1,SYNTHETIC-TERMS-C,SYNTHETIC-supplier_terms-3,2026-11-29T08:00:00Z,2026-11-29T08:00:00Z,demo

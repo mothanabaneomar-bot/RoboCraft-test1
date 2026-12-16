@@ -1,0 +1,1 @@
+inbound_line_id,sku_id,lot_ref,status,ordered_units,received_units,cancelled_units,arrival_at,last_usable_date,unit_book_cost,currency,source_ref,effective_at,known_at,tenant_id,business_line_ref

@@ -1,0 +1,2 @@
+target_id,sku_id,due_date,target_kind,target_units,hard_min_units,source_ref,effective_at,known_at,tenant_id
+TGT-1,SKU-DEMO,2026-11-30,SERVICE,4,1,SYNTHETIC-targets-1,2026-11-29T08:00:00Z,2026-11-29T08:00:00Z,demo
