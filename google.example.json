@@ -1,0 +1,16 @@
+{
+  "operator_sid": "REPLACE_WITH_AUTHORIZED_WINDOWS_SID",
+  "pharmacy": "demo",
+  "synthetic_demo_only": true,
+  "spreadsheet": "REPLACE_WITH_SYNTHETIC_SHEET_ID",
+  "sender": "sender@example.invalid",
+  "recipient": "receiver@example.invalid",
+  "demo_recipients": [
+    "receiver@example.invalid"
+  ],
+  "oauth_clients": {
+    "sheets": "private/oauth-sheets.json",
+    "send": "private/oauth-send.json",
+    "inbox": "private/oauth-inbox.json"
+  }
+}

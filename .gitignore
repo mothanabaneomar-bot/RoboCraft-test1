@@ -1,0 +1,12 @@
+private/
+.venv/
+.env*
+__pycache__/
+*.db*
+*.sqlite*
+oauth*.json
+client_secret*.json
+google.json
+*.log
+!.env.example
+Gmail_Login.txt

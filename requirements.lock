@@ -1,0 +1,12 @@
+# Tested together on CPython 3.14.4, Windows x64 (runtime and tests).
+colorama==0.4.6
+defusedxml==0.7.1
+et-xmlfile==2.0.0
+iniconfig==2.3.1
+openpyxl==3.1.5
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.0.2
+numpy==2.5.5
+scipy==1.17.1
