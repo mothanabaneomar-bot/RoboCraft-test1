@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>روبوكرافت</title>
+<link rel="preload" href="fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="bar">
+  <div class="brand" aria-label="روبوكرافت">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="name">روبوكرافت</span>
+  </div>
+  <nav class="tabs" aria-label="الأقسام">
+    <a href="#/home" data-view="home">الرئيسية</a>
+    <a href="#/order" data-view="order">مراجعة الطلبية</a>
+    <a href="#/history" data-view="history">الطلبيات السابقة</a>
+    <a href="#/audit" data-view="audit">سجل عمل الوكيل</a>
+  </nav>
+  <div class="task" id="task" role="status" aria-label="حالة المهمة"></div>
+</header>
+<aside class="demo" id="mode" aria-label="نوع التشغيل" hidden></aside>
+<main id="main" tabindex="-1"><p class="loading">جارٍ الاتصال بالتطبيق…</p></main>
+<dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>روبوكرافت | ملفات الصيدلية</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="module" src="import.js"></script>
+</head>
+<body>
+<header class="bar"><div class="brand"><span class="mark" aria-hidden="true"></span><span class="name">روبوكرافت</span></div>مساحة شراء جديدة</header>
+<main class="stack">
+<section class="sheet sec">
+<h1>استيراد بيانات الصيدلية</h1>
+<p id="mode"></p>
+<p>اختر مصنف Excel اصطناعيًا واحدًا أو ملفات CSV الثلاثة عشر معًا. لا ترفع بيانات مرضى أو حسابات حقيقية.</p>
+<input form="upload" type="file" aria-label="ملفات الصيدلية" multiple accept=".csv,.xlsx" required>
+<details><summary>أسماء الأوراق والأعمدة المعتمدة</summary>
+<p>احتفظ بالعناوين والقيم المباشرة دون صيغ. استخدم YYYY-MM-DD للتاريخ ووقتًا بإزاحة المنطقة.</p>
+<div id="schema" dir="ltr"></div></details>
+</section>
+<section class="sheet sec">
+<h2>فترة التحليل والتوقع</h2>
+<fieldset id="period" aria-describedby="when">
+<legend>المدة المطلوب تغطيتها بالطلبية</legend>
+<div class="choice"><label><input type="radio" name="days" value="7" checked><span>أسبوع — 7 أيام</span></label></div>
+<div class="choice"><label><input type="radio" name="days" value="14"><span>أسبوعان — 14 يوماً</span></label></div>
+<div class="choice"><label><input type="radio" name="days" value="30"><span>شهر — 30 يوماً</span></label></div>
+</fieldset>
+<dl id="range" class="kv" aria-live="polite" aria-atomic="true">
+<dt>تاريخ البداية</dt><dd><bdi class="num" id="start"></bdi></dd>
+<dt>تاريخ النهاية</dt><dd><bdi class="num" id="end"></bdi></dd>
+</dl>
+<p class="note" id="when">يبدأ التحليل من تاريخ اليوم، بشرط توفر بيانات مالية ومخزون وعروض صالحة لهذا التاريخ.</p>
+<form id="upload">
+<label class="choice"><input id="covered" type="checkbox" required>هذه تجربة اصطناعية مستقلة عن أي طلبية سابقة. يغطي بيان واحد الفترة المحددة وجميع الالتزامات حتى آخر استحقاق، دون تجديد الميزانية.</label>
+<div class="actions">
+<button class="btn primary" type="submit">تحقّق من الملفات</button></div></form>
+<p role="status" aria-live="polite"></p>
+<section id="review" hidden>
+<p>قد تكون طرأت تغييرات على المخزون والمبيعات والالتزامات المالية منذ إعداد الملف. يرجى مراجعة البيانات قبل المتابعة.</p>
+<details><summary>عرض البيانات ومراجعتها</summary>
+<p>سجلات أقدم حسب وقت السريان في عمّان. تعرض الأرقام صفوف الجداول بعد الاستيراد.</p>
+<div id="records"></div></details>
+<div class="actions">
+<button form="upload" id="confirm-age" class="btn primary">أؤكد صحة البيانات وأرغب بالاستمرار</button>
+<button type="button" id="replace">رفع ملف محدث</button></div>
+</section>
+<details id="forecast" hidden>
+<summary>التوقع الإحصائي من المبيعات التاريخية حسب الصنف</summary>
+<p>تقدير استشاري محدود الدليل من متوسط المبيعات المؤهلة، يفترض فتح الصيدلية يوميًا. تظهر الكسور بلا تقريب. تغيير المبيعات وحده لا يغيّر كميات الطلب المستوردة.</p>
+<ul></ul></details>
+<div class="actions"><button id="continue" hidden>متابعة إلى ميزانية الشراء</button></div>
+</section>
+<section class="sheet sec">
+<h2>قبل حساب الطلبية</h2>
+<p><strong>سيناريو الطلب المستورد المستخدم في حساب الطلبية</strong> يأتي من جدول scenarios لكل صنف ويوم. يستخدمه الحساب المالي وفحص المخاطر. التوقع الإحصائي استشاري.</p>
+<p>راجع بيانات الأصناف والمخزون والحركة والمبيعات، ثم التأكيدات المالية للسيولة والاحتياطي والالتزامات وحدّ الفترة.</p>
+<p>يقرأ الوكيل عروض الموردين عند بدء المهمة. لا تمنح مراجعة الملفات موافقة على الشراء أو الإرسال.</p>
+<p class="muted">لاستكمال طلبية قائمة، أعد فتح مساحتها الأصلية. لا تُنشئ مساحة أخرى لتجاوز إرسال معلّق أو لإجراء شراء تالٍ للصيدلية نفسها. لا يمكن إثبات ترحيل الالتزامات بين التجارب.</p>
+</section>
+</main>
+</body></html>
